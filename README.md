@@ -1,2 +1,2 @@
-# XII-NOVA
+# CLAUDE-XII
 Your Personal AI, Right at Your Fingertips — in the Terminal.
